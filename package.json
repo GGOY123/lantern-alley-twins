@@ -1,0 +1,15 @@
+{
+  "name": "lantern-alley-twins",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lantern Alley Twins - a four-set spot-the-difference picture hunt drawn entirely in canvas",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/",
+    "start": "node main.ts"
+  }
+}

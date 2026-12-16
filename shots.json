@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=7", "note": "Set 1 Lantern Alley mid-play: three gold rings found and spread out, 4 LEFT, magnifier over the right panel, timer about 60%, streak x3, hint ready." },
+  { "name": "2-reef.jpg", "query": "?shot=reef&seed=7", "note": "Set 2 Coral Post Office: four of nine found, 5 LEFT, magnifier on the left panel." },
+  { "name": "3-snow.jpg", "query": "?shot=snow&seed=7", "note": "Set 3 Snowcap Village: five of eleven found, 6 LEFT, amber timer bar." },
+  { "name": "4-complete.jpg", "query": "?shot=complete&seed=7", "note": "Set 4 Orbital Greenhouse cleared: set-complete card over the scene, confetti, all thirteen rings, 0 LEFT." }
+]
